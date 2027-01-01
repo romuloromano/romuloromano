@@ -7,7 +7,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/romuloromano)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:romulo.fromano@gmail.com)
 
-[🇺🇸 Read in English](#-hi-im-romulo-romano)
+[Read in English](#-hi-im-romulo-romano)
 
 </div>
 
@@ -83,15 +83,15 @@ Atualmente estou cursando um **MBA em AI-Engineering & Multi-Agents**, explorand
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=romuloromano&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=romuloromano&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+  <img height="165em" src="https://github-readme-stats-salesp07.vercel.app/api?username=romuloromano&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
+  <img height="165em" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=romuloromano&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 </div>
 
 ---
 
 <div align="center">
 
-## 🇺🇸 Hi, I'm Romulo Romano
+## Hi, I'm Romulo Romano
 
 </div>
 
