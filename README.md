@@ -30,6 +30,7 @@ Atualmente estou cursando um **MBA em AI-Engineering & Multi-Agents**, explorand
 | :--- | :--- | :--- |
 | **[agent-chaos](https://github.com/romuloromano/agent-chaos)** | CLI e framework *agentic harness* local-first com injeção de falhas (`ChaosInjector`), guardrails (prompt-injection / PII), RAG e métricas de FinOps. | `Python` `Typer` `Rich` `Ollama` |
 | **[personal-assistant](https://github.com/romuloromano/personal-assistant)** | Assistente desktop local-first com persistência H2 e integração com LLMs locais, empacotado como executável Windows standalone (`.exe`). | `Java` `Quarkus` `LangChain4j` `H2` `Ollama` |
+| **[mr-robot-dock](https://github.com/romuloromano/mr-robot-dock)** | Command deck *local-first* estilo Pip-Boy que transforma smartphones em painel de controle do PC (telemetria, 12 macros Windows, mídia, clipboard em LAN, Pomodoro e `ollama ps`), empacotado como `.exe` standalone. | `Python` `psutil` `Ollama` `PWA` `PyInstaller` |
 | **[byte-finops-companion](https://github.com/romuloromano/byte-finops-companion)** | Companheiro de desktop (Byte) com monitoramento FinOps de tokens de IA, reações baseadas em telemetria do sistema, LLM local e suporte bilíngue (PT/EN). | `Python` `PySide6` `FastAPI` `Ollama` |
 | **[byte-gravity-timer](https://github.com/romuloromano/byte-gravity-timer)** | Temporizador minimalista em cubo 3D flutuante para desktop com 5 temas configuráveis e áudio sintetizado em memória por tema, empacotado para Windows (`.exe`). | `Python` `PySide6` `PyInstaller` |
 | **[ArchGuard AI](https://github.com/romuloromano)** | Auditor arquitetural de código baseado em RAG desenvolvido no MBA (Grupo 10), atingindo 80% de acurácia com `llama3` local. | `Python` `RAG` `Streamlit` `Ollama` |
@@ -101,7 +102,7 @@ I'm currently pursuing an **MBA in AI-Engineering & Multi-Agents**, focusing on 
 - 🔭 **Currently exploring:** Local-first AI agents, chaos engineering for LLMs, guardrails, and AI FinOps.
 - 🎓 **Education:** MBA in AI-Engineering & Multi-Agents (in progress) | Specializations in Distributed Software Architecture (PUC Minas) & Java Technology (UTFPR) | Postgraduate degree (FIAP).
 - 🌱 **Currently learning:** Node.js, Express.js, and MongoDB.
-- 📫 **Highlights:** Check out [`agent-chaos`](https://github.com/romuloromano/agent-chaos), [`personal-assistant`](https://github.com/romuloromano/personal-assistant), [`byte-finops-companion`](https://github.com/romuloromano/byte-finops-companion), and [`virtual-pet-core`](https://github.com/romuloromano/virtual-pet-core) above.
+- 📫 **Highlights:** Check out [`agent-chaos`](https://github.com/romuloromano/agent-chaos), [`personal-assistant`](https://github.com/romuloromano/personal-assistant), [`mr-robot-dock`](https://github.com/romuloromano/mr-robot-dock), [`byte-finops-companion`](https://github.com/romuloromano/byte-finops-companion), and [`virtual-pet-core`](https://github.com/romuloromano/virtual-pet-core) above.
 
 ---
 
